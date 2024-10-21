@@ -1,0 +1,1 @@
+Esta Wiki ha sido contruida para alojar la documentación técnica detallada del sistema de monitoreo IoT desarrollado para las cámaras frigoríficas del restaurante Le Boucher. El sistema está diseñado para monitorear en tiempo real las condiciones ambientales críticas dentro de las cámaras, asegurando la óptima conservación de la carne vacuna envasada al vacío.
