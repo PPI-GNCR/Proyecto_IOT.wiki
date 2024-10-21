@@ -5,13 +5,10 @@ La arquitectura del sistema IoT consta de los siguientes componentes principales
 
 1.1. Microcontrolador ESP32: El microcontrolador ESP32 fue seleccionado debido a su capacidad de manejar múltiples tareas, incluyendo conectividad WiFi y gestión de sensores/actuadores. Sus características de bajo costo y consumo energético lo hacen ideal para este tipo de aplicaciones IoT.
 
-1.2. Sensores
- 
-DHT22 (temperatura/humedad): El sensor DHT22 se eligió por su mayor precisión y rango de medición extendido en comparación con el DHT11. Este sensor proporciona mediciones precisas de temperatura y humedad ambiente, cruciales para el control de la cámara frigorífica.
-
-ZMPT101B (voltaje): El sensor ZMPT101B permite monitorear la estabilidad del suministro eléctrico, lo cual es fundamental para asegurar el correcto funcionamiento de la cámara de refrigeración.
-
-Sensor magnético (puerta): El sensor magnético detecta el estado de apertura/cierre de la puerta de la cámara frigorífica, permitiendo identificar situaciones en las que la puerta queda abierta y compromete las condiciones ambientales.
+1.2. Sensores  
+ * DHT22 (temperatura/humedad): El sensor DHT22 se eligió por su mayor precisión y rango de medición extendido en comparación con el DHT11. Este sensor proporciona mediciones precisas de temperatura y humedad ambiente, cruciales para el control de la cámara frigorífica.  
+* ZMPT101B (voltaje): El sensor ZMPT101B permite monitorear la estabilidad del suministro eléctrico, lo cual es fundamental para asegurar el correcto funcionamiento de la cámara de refrigeración.  
+* Sensor magnético (puerta): El sensor magnético detecta el estado de apertura/cierre de la puerta de la cámara frigorífica, permitiendo identificar situaciones en las que la puerta queda abierta y compromete las condiciones ambientales.
 
 1.3. Actuadores: buzzer, LEDs. 
 El sistema utiliza un buzzer para alertas sonoras y un conjunto de LEDs para indicadores visuales. Estos actuadores permiten notificar al personal del restaurante sobre condiciones ambientales fuera de los rangos aceptables.
