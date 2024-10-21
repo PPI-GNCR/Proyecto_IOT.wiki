@@ -10,7 +10,7 @@ La arquitectura del sistema IoT consta de los siguientes componentes principales
 * ZMPT101B (voltaje): El sensor ZMPT101B permite monitorear la estabilidad del suministro eléctrico, lo cual es fundamental para asegurar el correcto funcionamiento de la cámara de refrigeración.  
 * Sensor magnético (puerta): El sensor magnético detecta el estado de apertura/cierre de la puerta de la cámara frigorífica, permitiendo identificar situaciones en las que la puerta queda abierta y compromete las condiciones ambientales.
 
-1.3. Actuadores: buzzer, LEDs. 
+1.3. Actuadores: buzzer, LEDs.  
 El sistema utiliza un buzzer para alertas sonoras y un conjunto de LEDs para indicadores visuales. Estos actuadores permiten notificar al personal del restaurante sobre condiciones ambientales fuera de los rangos aceptables.
 
 2. Comunicación:
