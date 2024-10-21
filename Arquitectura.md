@@ -14,12 +14,12 @@ La arquitectura del sistema IoT consta de los siguientes componentes principales
 El sistema utiliza un buzzer para alertas sonoras y un conjunto de LEDs para indicadores visuales. Estos actuadores permiten notificar al personal del restaurante sobre condiciones ambientales fuera de los rangos aceptables.  
 
 
-2. Comunicación:
+2. Comunicación
 
 2.1. Protocolo MQTT para envío de datos a la nube  
 
 
-3. Plataforma en la Nube (Azure):
+3. Plataforma en la Nube (Azure)
 
 3.1. Azure IoT Hub: Recepción y gestión de datos de dispositivos IoT
 
