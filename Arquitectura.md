@@ -3,7 +3,7 @@
 La arquitectura del sistema IoT consta de los siguientes componentes principales:
 1. Dispositivos IoT:
 
-1.1. Microcontrolador ESP32: El microcontrolador ESP32 fue seleccionado debido a su capacidad de manejar múltiples tareas, incluyendo conectividad WiFi y gestión de sensores/actuadores. Sus características de bajo costo y consumo energético lo hacen ideal para este tipo de aplicaciones IoT.
+1.1. Microcontrolador ESP32: El dispositivo fue seleccionado debido a su capacidad de manejar múltiples tareas, incluyendo conectividad WiFi y gestión de sensores/actuadores. Sus características de bajo costo y consumo energético lo hacen ideal para este tipo de aplicaciones IoT.
 
 1.2. Sensores  
  * DHT22 (temperatura/humedad): El sensor DHT22 se eligió por su mayor precisión y rango de medición extendido en comparación con el DHT11. Este sensor proporciona mediciones precisas de temperatura y humedad ambiente, cruciales para el control de la cámara frigorífica.  
